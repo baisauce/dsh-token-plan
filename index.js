@@ -419,6 +419,8 @@ export function apply(ctx) {
     for (const id of providers) {
       petCtx.effect(() => petCtx.petApi7340.balance.register({
         id,
+        name: 'Qwen Token Plan',
+        credential: { mode: 'none' },
         fetch: async ({ provider }) => readingForPet(provider ?? id),
       }), `dsh-token-plan: balance provider ${id}`);
     }

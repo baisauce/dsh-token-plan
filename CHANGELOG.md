@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 — 2026-12-14
+
+- Fix the dsh-pet balance registration: the provider definition now carries the
+  required `name` ("Qwen Token Plan") and an explicit `credential: { "mode": "none" }`,
+  so `balance.register` no longer throws and the pet bubble is labelled properly.
+- `package.json` version now follows the release tags (`v1.0.1`).
+
 ## 0.1.0 — 2026-11-22
 
 - `token_plan` tool and `/tokenplan` command for the Qianwen Token Plan.

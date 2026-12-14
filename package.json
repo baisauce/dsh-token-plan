@@ -1,6 +1,6 @@
 {
   "name": "dsh-token-plan",
-  "version": "0.1.0",
+  "version": "1.0.1",
   "private": true,
   "description": "Qianwen Token Plan credits for DeepSeek Harness: a token_plan tool, a /tokenplan command, a dsh-pet balance bubble with a usage bar, and silent renewal of the Qwen CLI login.",
   "type": "module",
